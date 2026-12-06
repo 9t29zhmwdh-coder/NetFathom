@@ -5,6 +5,20 @@ Format based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
+## [1.2.6] - 2026-12-06
+
+### Changed
+
+Dependency and CI updates merged since v1.2.5, each with green checks:
+
+- ci(dependabot): monatlich und gruppiert (#81)
+- docs: Dashboard-Screenshot auf den Namen NetFathom aktualisieren (#82)
+- chore(ci): bump the actions group across 1 directory with 5 updates (#68)
+- chore(deps): Python-Abhaengigkeiten mit Hashes aktualisieren (#83)
+- chore(deps): Python-Abhaengigkeiten komplett aktualisieren (#84)
+
+---
+
 ## [1.2.5] - 2026-12-05
 
 ### Changed
